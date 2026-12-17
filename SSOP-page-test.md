@@ -46,3 +46,5 @@ Tri :
 | Ce qui est en ligne | la branche `main`, déployée par Vercel | tout le monde, au lien de production | la fusion d'une pull request |
 
 ## Amendements
+
+- 2026-12-17 : la fusion par Claude n'est plus une exception bornée à ce dépôt ; la compétence git de l'agence publie ainsi dans chaque projet.

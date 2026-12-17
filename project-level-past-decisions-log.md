@@ -13,3 +13,4 @@ Problem and decision are one line each. An error code, a trace id or a ticket nu
 | 2026-11-26 | Dans le fichier de la page, TypeScript réduit une constante annotée à sa valeur et refuse de la comparer à l'autre | Le statut vit dans son propre module, et la page l'importe avec son type entier | TS2367 |
 | 2026-11-26 | Le domaine que Vercel donne au projet, page-test-sooty.vercel.app, ne dit rien au consultant | Le lien de production est page-test-waveprom.vercel.app, ajouté au projet | - |
 | 2026-11-26 | Le mail de l'agence tutoie le consultant, et la page le vouvoyait | La mission, la victoire et le bouton le tutoient, comme les phrases de Claude | inbox 005 |
+| 2026-12-17 | Les consignes demandaient une fusion par `gh pr merge`, et la compétence git de l'agence publie déjà seule | Le « c'est bon » du consultant lance la publication par /git, et l'exception de ce dépôt disparaît | WaveProm/onboarding-integration-continue-waveprom#16 |

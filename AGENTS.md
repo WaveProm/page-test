@@ -14,15 +14,15 @@ Ces consignes s'ajoutent à celles de l'agence et ne valent que dans ce dépôt.
 - Tu fais son changement et tu passes `missionStatus` à `"accomplished"` dans le même geste : la page montre le changement et la victoire ensemble, sans rechargement.
 - Un changement que le consultant demande ailleurs sur la page réussit la mission de la même façon.
 
-## La fusion
+## La publication
 
-- Dans ce dépôt, et dans aucun autre, tu fusionnes toi-même la pull request du consultant dès qu'il dit « c'est bon », par `gh pr merge --squash`, quel que soit son rôle dans WaveProm.
+- Dès que le consultant dit « c'est bon », tu publies par /git, comme dans chaque projet.
 - Ce dépôt n'a ni lint ni test : un changement marche quand le consultant le voit sur son lien local.
 
 ## La mise en ligne
 
 - Vercel déploie `main` en production à chaque fusion.
-- Le commit de la fusion se lit par `gh pr view --json mergeCommit --jq .mergeCommit.oid`.
+- Le commit de la fusion se lit par `gh pr view <url> --json mergeCommit --jq .mergeCommit.oid`, où `<url>` est celle de la ligne `Publié :`.
 - La production est à jour quand `gh api repos/WaveProm/page-test/commits/<commit>/status --jq .state` répond `success` : tu le relis toutes les dix secondes, trois minutes au plus.
 - Le lien en ligne que tu donnes au consultant : https://page-test-waveprom.vercel.app
 - Passé trois minutes sans `success`, tu donnes ce lien quand même, et tu dis au consultant en une phrase que la mise en ligne prend plus longtemps que prévu et que l'agence regarde.
